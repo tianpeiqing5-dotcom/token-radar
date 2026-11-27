@@ -1,2 +1,2 @@
-# token-radar-tianpeiqing5-dotcom-token-radar-
+# token-radar
 q q q
